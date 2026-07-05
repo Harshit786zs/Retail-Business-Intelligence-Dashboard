@@ -29,7 +29,7 @@ The dashboard enables decision-makers to monitor business performance, identify 
 
 > *(Replace the image path with your uploaded screenshot.)*
 
-![Executive Dashboard](screenshots/Executive_Dashboard.png)
+ ![Executive Dashboard](Executive_Dashboard.png)
 
 ---
 
